@@ -1,78 +1,52 @@
 # Socotri Language Center for Studies and Research
 
-**Web Design & Development | WordPress | Digital Cultural Preservation**
+**WordPress · Arabic right-to-left interface · Socotra, Yemen**
 
-[Visit Live Website](https://www.socotrilanguage.center/)
+[Visit the live website](https://www.socotrilanguage.center/) · [About the center](https://www.socotrilanguage.center/about)
 
-## Project Overview
+I designed, built and launched the center’s Arabic website independently. I continue to manage the site, domain and hosting.
 
-The Socotri Language Center for Studies and Research is a research institution dedicated to documenting, studying, and preserving the Socotri language and the cultural heritage of the Socotra Archipelago, Yemen.
+The center documents the Socotri language and the cultural heritage of the Socotra Archipelago. The website brings together research projects, heritage articles and digital tools. Visitors can browse research initiatives, such as the Socotri dictionary project, or read about traditions such as oral storytelling and folk arts.
 
-I independently designed, developed, and deployed the center's website and continue to manage and maintain it.
+## Website preview
 
-## Project Objectives
+| Research projects · مشاريعنا | Cultural heritage · تراثنا |
+| --- | --- |
+| [![Arabic project directory with search and cards for language education, research and digital archiving](docs/images/projects.webp)](docs/images/projects.webp) | [![Heritage articles on architecture, oral traditions, folk arts and local knowledge](docs/images/heritage.webp)](docs/images/heritage.webp) |
 
-- Support the digital preservation of the Socotri language.
-- Promote linguistic and cultural research.
-- Provide an online presence for the research center.
-- Improve access to the center's research activities and initiatives.
-- Raise awareness of Socotra's linguistic and cultural heritage.
+Both sections use the same right-to-left layout. A search field sits above a grid of cards, each with an image, date, short description and link to the full entry.
 
-## Website Sections
+### Digital tools · الأدوات الرقمية
 
-- About the Center
-- Research Departments
-- Team and Partners
-- News and Updates
-- Research Projects
-- Digital Tools
-- Cultural Heritage
-- Annual Reports
-- Contact Information
+The Digital Tools page introduces the Socotri keyboard for typing in the language. Its resource card gives visitors a short description and a direct link to the keyboard details.
 
-## My Responsibilities
+[![Arabic Digital Tools page featuring the Socotri keyboard and its details button](docs/images/digital-tools.webp)](docs/images/digital-tools.webp)
 
-**Role:** Web Designer, Developer & Website Administrator
+<details>
+<summary><strong>Homepage · الرئيسية</strong> — view full page</summary>
 
-- Designed the website interface and page layouts.
-- Developed the website independently using WordPress.
-- Organized the website structure and navigation.
-- Registered and configured the domain name.
-- Purchased and configured web hosting.
-- Deployed the website to its live environment.
-- Continue to manage and maintain the website.
+The homepage pairs the center’s bilingual name with a photograph of Socotra’s dragon’s blood tree. The Arabic navigation bar links to the center’s departments, projects, digital tools and news.
 
-## Technologies & Infrastructure
+![Homepage with the center logo, Arabic navigation, dragon’s blood tree and news carousel](docs/images/home.webp)
 
-| Category | Technology |
-|---|---|
-| Content Management System | WordPress |
-| Web Design | Custom Website Design |
-| Language Support | Arabic (RTL) |
-| Infrastructure | Web Hosting |
-| Domain Management | Domain Registration & Configuration |
+</details>
 
-## Project Significance
+<details>
+<summary><strong>About the center · من نحن</strong> — view full page</summary>
 
-This project connects web development with linguistic research and cultural preservation. It provides a digital platform through which the center can share its activities, research initiatives, and cultural resources with a wider audience.
+The introduction is followed by four tabs covering the center, its vision, its mission and its objectives.
 
-## Project Information
+![Arabic introduction and four tabs on the About page](docs/images/about.webp)
 
-| Attribute | Details |
-|---|---|
-| Project Type | Research Institution Website |
-| Development | Individual |
-| Status | Live |
-| Maintenance | Ongoing |
-| Location | Socotra, Yemen |
-| Website | [socotrilanguage.center](https://www.socotrilanguage.center/) |
+</details>
 
-## Developer
+## My responsibilities
 
-**Hammam Althokli**
+| Stage | Work |
+| --- | --- |
+| Design | I organized the navigation and designed Arabic page layouts for institutional information, project listings and heritage articles. |
+| Development | I built the site in WordPress and organized its content into sections for the center’s activities and resources. |
+| Launch | I registered the domain, set up hosting and deployed the site. |
+| Maintenance | I administer WordPress and manage the domain and hosting. |
 
-[GitHub Profile](https://github.com/hammamalthokli)
-
----
-
-This repository serves as a portfolio presentation and documentation of the project. The website source files and administrative configurations are not publicly distributed.
+[Hammam Althokli](https://github.com/hammamalthokli) · Website designer, developer and administrator
